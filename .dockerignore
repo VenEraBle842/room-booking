@@ -1,0 +1,9 @@
+*
+!app/
+!migrations/
+!stub_calendar/
+!pyproject.toml
+!alembic.ini
+!openapi.yaml
+**/__pycache__/
+**/*.pyc
